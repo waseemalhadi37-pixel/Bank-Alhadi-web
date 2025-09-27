@@ -1,0 +1,39 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #aecae7;
+  color: #333;
+}
+
+.main-header {
+  background-color: #004d40;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.main-nav {
+  background-color: #e0f7fa;
+  padding: 10px;
+  text-align: center;
+}
+
+.main-nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #00695c;
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  color: #004d40;
+}
+
+.main-footer {
+  background-color: #004d40;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
